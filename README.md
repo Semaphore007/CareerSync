@@ -344,7 +344,7 @@ http://localhost:8501
 
 Computer Science & Engineering | AI/ML Enthusiast
 
-- GitHub: https://github.com/SiddharthGautam282003
+- GitHub: https://github.com/Semaphore007
 - LinkedIn: https://www.linkedin.com/in/siddharth-gautam-883539238
 
 ---
